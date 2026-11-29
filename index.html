@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>      
+    <meta name="author"  content="KAM_dew">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>convertisseur</title>
+    <script src="script.js" defer></script>    
+    <link rel="stylesheet" href="style.css">
+</head>     
+<body>
+    <header role="dialog"> <h1> <span style="color: white; font-size: larger; font-style: 'bold';">convertisseur | </span> <span style="font-size: large; filter: drop-shadow(2px 1px orange); font-style: italic;">Binaire</span> <span style="font-size: large; font-style: oblique; filter: drop-shadow(1px 1px red);" >Décimal</span> <span style="font-size: large; filter: drop-shadow(2px 3px orange);" >Héxadecimal</span> <span style="font-size: large; filter: drop-shadow(2px 3px white);" >Text</span></h1> <button type="button" id="bt" >Convertir</button> </header>
+    <main role="banner">
+        <div style="text-align: center;"> <h2>Saisis une valeur : les autres champs se mettent à jour. </h2><br></div>
+
+        <div class="container">
+
+        <div> <p class="p1">Binaire: <input type="text" name="Binaire" id="Binaire" spellcheck="false" placeholder="Entrez vos binaire ici" >  <br> <small>octets de 1 à 8 bits séparés par des espaces</small> </p></div> 
+        <div> <p class="p2">Décimal: <input inputmode="numeric" type="text" name="Decimal" id="Decimal" placeholder="saissez vos décimeaux">  <br> <small>octets de 0 à 255, séparés par des espaces</small></p> </div>
+        <div> <p class="p3">Héxadecimal:<input type="text" name="Hexadecimal" id="Hexadecimal" spellcheck="false" placeholder="Ecrivez ici vos hexadécimaux"> <br> <small>octets hexadécimaux séparés par des espaces</small></p></div>
+        <div> <p class="p4">Text: <input type="text" name="Text" id="Text" placeholder="uniqument du text" > <br> <small>exemple: Je convertis</small></p></div>
+        
+       </div>
+       
+
+    </main>
+
+    <footer> <h3>Copyright <span style="color: white; font-size: larger;">&copy;</span> KAM_dew</h3><h3>Soutenir KAM_dew <a href="https://aliou.netlify.app/">ligne</a></h3>
+    </footer>
+</body>
+</html>
